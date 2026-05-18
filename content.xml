@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260518173820BG04R9</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260518173820V6453X</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SDA &quot;Descubro la granja con mis cinco sentidos&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto animales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana Isabel López Martínez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El Proyecto consiste en descubrir los animales de la granja a través de todos los sentidos, con actividades manipulativas y sensoriales. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779118289907</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpbbajgj-e5m2v2lvs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio / Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio / Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio / Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpbbajgj-e5m2v2lvs</odePageId>
+      <odeBlockId>block-1779115616479-3xg5zhqxa</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpbbajgj-e5m2v2lvs</odePageId>
+          <odeBlockId>block-1779115616479-3xg5zhqxa</odeBlockId>
+          <odeIdeviceId>idevice-1779115616475-bz1gb7i2s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>SDA: Descubrimos la granja con los cinco sentidos</strong></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/flutie8211-farm-7610942.jpg" title="Granja" width="1236" height="999" alt="Granja" /></p>
+<p style="text-align: center;"><em>Imagen de Pixabay</em></p>
+<p style="text-align: center;">En esta SDA trabajaremos los animales de la granja a través de todos nuestros sentidos. </p>
+<p style="text-align: center;">¡Prepárate y déjate llevar para descubrirlos!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115616475-bz1gb7i2s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>SDA: Descubrimos la granja con los cinco sentidos</strong></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/flutie8211-farm-7610942.jpg\" title=\"Granja\" width=\"1236\" height=\"999\" alt=\"Granja\" /></p>\n<p style=\"text-align: center;\"><em>Imagen de Pixabay</em></p>\n<p style=\"text-align: center;\">En esta SDA trabajaremos los animales de la granja a través de todos nuestros sentidos. </p>\n<p style=\"text-align: center;\">¡Prepárate y déjate llevar para descubrirlos!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115378079-bhu6hqmoo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115378079-bhu6hqmoo</odePageId>
+      <odeBlockId>block-1779115564650-aicugtr45</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115378079-bhu6hqmoo</odePageId>
+          <odeBlockId>block-1779115564650-aicugtr45</odeBlockId>
+          <odeIdeviceId>idevice-1779115564643-494rf4g5f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace podrán acceder a la descripción del proyecto que vamos a llevar a cabo: </p>
+<p>https://docs.google.com/document/d/1dW7wFQ02lSRacv6shMg1pyVG2UuW4sMCHB0aNyViixk/edit?usp=sharing</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115564643-494rf4g5f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace podrán acceder a la descripción del proyecto que vamos a llevar a cabo: </p>\n<p>https://docs.google.com/document/d/1dW7wFQ02lSRacv6shMg1pyVG2UuW4sMCHB0aNyViixk/edit?usp=sharing</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115386498-xy7gl5xwk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115386498-xy7gl5xwk</odePageId>
+      <odeBlockId>block-1779115929442-qx3o9akb4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115386498-xy7gl5xwk</odePageId>
+          <odeBlockId>block-1779115929442-qx3o9akb4</odeBlockId>
+          <odeIdeviceId>idevice-1779115929433-w7kj10qlf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La herramienta seleccionada con la que vamos a realizar nuestra tarea final es <strong>Canva</strong>.</p>
+<p><img src="{{context_path}}/content/resources/descarga.jfif" width="115" height="101" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: justify;">La actividad está dirigida a alumnado de aula específica de 3 años, con Trastorno del Espectro Autista (TEA), y tiene como objetivo principal favorecer la imitación de sonidos y la identificación de animales.</p>
+<p style="text-align: justify;">Además, se trata de una herramienta de fácil acceso, ya que se puede utilizar desde cualquier dispositivo (ordenador, tablet o pizarra digital).</p>
+<p style="text-align: justify;">A través de una presentación diseñada en Canva, el alumnado podrá interactuar de manera sencilla para asociar imágenes con sonidos e imitar los sonidos de los animales, siempre con apoyo de la maestra. Esta interacción será básica y adaptada a su nivel.</p>
+<p style="text-align: justify;">Uno de los principales motivos de la elección de Canva es la posibilidad de crear presentaciones visuales muy claras y estructuradas para el alumnado con TEA. Esto permite centrar la atención en los estímulos relevantes.</p>
+<p style="text-align: justify;">Además, la herramienta permite incorporar elementos visuales y auditivos de forma simultánea, reforzando el aprendizaje a través de diferentes canales sensoriales, lo cual resulta especialmente beneficioso en este tipo de alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779115929433-w7kj10qlf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La herramienta seleccionada con la que vamos a realizar nuestra tarea final es <strong>Canva</strong>.</p>\n<p><img src=\"{{context_path}}/content/resources/descarga.jfif\" width=\"115\" height=\"101\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: justify;\">La actividad está dirigida a alumnado de aula específica de 3 años, con Trastorno del Espectro Autista (TEA), y tiene como objetivo principal favorecer la imitación de sonidos y la identificación de animales.</p>\n<p style=\"text-align: justify;\">Además, se trata de una herramienta de fácil acceso, ya que se puede utilizar desde cualquier dispositivo (ordenador, tablet o pizarra digital).</p>\n<p style=\"text-align: justify;\">A través de una presentación diseñada en Canva, el alumnado podrá interactuar de manera sencilla para asociar imágenes con sonidos e imitar los sonidos de los animales, siempre con apoyo de la maestra. Esta interacción será básica y adaptada a su nivel.</p>\n<p style=\"text-align: justify;\">Uno de los principales motivos de la elección de Canva es la posibilidad de crear presentaciones visuales muy claras y estructuradas para el alumnado con TEA. Esto permite centrar la atención en los estímulos relevantes.</p>\n<p style=\"text-align: justify;\">Además, la herramienta permite incorporar elementos visuales y auditivos de forma simultánea, reforzando el aprendizaje a través de diferentes canales sensoriales, lo cual resulta especialmente beneficioso en este tipo de alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115395701-t1n3a993g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115395701-t1n3a993g</odePageId>
+      <odeBlockId>block-1779116638444-n970tr1jx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115395701-t1n3a993g</odePageId>
+          <odeBlockId>block-1779116638444-n970tr1jx</odeBlockId>
+          <odeIdeviceId>idevice-1779116638440-fxafu4zxv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">A continuación, en el siguiente enlace podremos acceder a las actividades que se van a realizar durante toda la SDA relacionadas con sus criterios de evaluación y algunos aspectos metodológicos. </p>
+<p><a href="https://docs.google.com/document/d/1IVD4LU8NEgw87lcbhrwJadprjXVHWgyarGPACG6mr8A/edit?usp=sharing">https://docs.google.com/document/d/1IVD4LU8NEgw87lcbhrwJadprjXVHWgyarGPACG6mr8A/edit?usp=sharing</a></p>
+<p><img src="{{context_path}}/content/resources/curious_collectibles-education-5138608.jpg" title="Actividad" width="1236" height="824" alt="Actividad" /><br /></p>
+<p style="text-align: center;"><em>Imagen de Pixabay</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779116638440-fxafu4zxv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">A continuación, en el siguiente enlace podremos acceder a las actividades que se van a realizar durante toda la SDA relacionadas con sus criterios de evaluación y algunos aspectos metodológicos. </p>\n<p><a href=\"https://docs.google.com/document/d/1IVD4LU8NEgw87lcbhrwJadprjXVHWgyarGPACG6mr8A/edit?usp=sharing\">https://docs.google.com/document/d/1IVD4LU8NEgw87lcbhrwJadprjXVHWgyarGPACG6mr8A/edit?usp=sharing</a></p>\n<p><img src=\"{{context_path}}/content/resources/curious_collectibles-education-5138608.jpg\" title=\"Actividad\" width=\"1236\" height=\"824\" alt=\"Actividad\" /><br /></p>\n<p style=\"text-align: center;\"><em>Imagen de Pixabay</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115402203-bd2kvk4zb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115402203-bd2kvk4zb</odePageId>
+      <odeBlockId>block-1779116803807-4fq5yrr1y</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115402203-bd2kvk4zb</odePageId>
+          <odeBlockId>block-1779116803807-4fq5yrr1y</odeBlockId>
+          <odeIdeviceId>idevice-1779116803802-738xpnd50</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La temporalización se podrá ver en la siguiente imagen en la que aparecen las sesiones con las actividades principales de cada una de ellas, así como recursos y agrupamientos. </p>
+<p><img src="{{context_path}}/content/resources/Mindmeister (1).png" title="Temporalización" width="1132" height="568" alt="Temporalización" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779116803802-738xpnd50","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La temporalización se podrá ver en la siguiente imagen en la que aparecen las sesiones con las actividades principales de cada una de ellas, así como recursos y agrupamientos. </p>\n<p><img src=\"{{context_path}}/content/resources/Mindmeister (1).png\" title=\"Temporalización\" width=\"1132\" height=\"568\" alt=\"Temporalización\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115408283-yulqczw50</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115408283-yulqczw50</odePageId>
+      <odeBlockId>block-1779116913040-s3i7972ai</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115408283-yulqczw50</odePageId>
+          <odeBlockId>block-1779116913040-s3i7972ai</odeBlockId>
+          <odeIdeviceId>idevice-1779116913032-6j21fa0l3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace podemos acceder a los instrumentos de evaluación:</p>
+<p><a href="https://docs.google.com/document/d/1dRwHTK3_eZauCDlxvf3QWjUzNcCg-W3MPnIxeyw4t7c/edit?usp=sharing">https://docs.google.com/document/d/1dRwHTK3_eZauCDlxvf3QWjUzNcCg-W3MPnIxeyw4t7c/edit?usp=sharing</a></p>
+<p><img src="{{context_path}}/content/resources/ikruemel-survey-7046888.jpg" title="Evaluación" width="1236" height="825" alt="Evaluación" /><br /></p>
+<p style="text-align: center;"><em>Imagen de Pixabay</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779116913032-6j21fa0l3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace podemos acceder a los instrumentos de evaluación:</p>\n<p><a href=\"https://docs.google.com/document/d/1dRwHTK3_eZauCDlxvf3QWjUzNcCg-W3MPnIxeyw4t7c/edit?usp=sharing\">https://docs.google.com/document/d/1dRwHTK3_eZauCDlxvf3QWjUzNcCg-W3MPnIxeyw4t7c/edit?usp=sharing</a></p>\n<p><img src=\"{{context_path}}/content/resources/ikruemel-survey-7046888.jpg\" title=\"Evaluación\" width=\"1236\" height=\"825\" alt=\"Evaluación\" /><br /></p>\n<p style=\"text-align: center;\"><em>Imagen de Pixabay</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115418852-6cfvrmak8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos (curación de contenidos)</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos (curación de contenidos)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115418852-6cfvrmak8</odePageId>
+      <odeBlockId>block-1779116109077-sqez7xvld</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115418852-6cfvrmak8</odePageId>
+          <odeBlockId>block-1779116109077-sqez7xvld</odeBlockId>
+          <odeIdeviceId>idevice-1779116109071-m1kj2c6sv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;">En estos enlaces podrás ver los recursos que vamos a utilizar para nuestro proyecto. </p>
+<p><img src="{{context_path}}/content/resources/manfredsteger-pixel-cells-3947916.svg" title="recursos" width="1236" height="874" alt="recursos" /><br /></p>
+<p style="text-align: center;"><em>Imagen de Pixabay</em></p>
+<p style="text-align: justify;">En primer lugar, podrás acceder a las herramientas que van a usar los alumnos durante toda la SDA. </p>
+<p style="text-align: justify;"><a href="https://padlet.com/alopmar819k/sda-camino-por-la-selva-4o8y39mmpm8lhsh3">https://padlet.com/alopmar819k/sda-camino-por-la-selva-4o8y39mmpm8lhsh3</a></p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">En este enlace podrás ver las herramientas que vamos a usar como maestros para nuestro día a día. </p>
+<p style="text-align: justify;"><a href="https://www.symbaloo.com/shared/AAAAAReBJ6AAA41-5EanfQ==">https://www.symbaloo.com/shared/AAAAAReBJ6AAA41-5EanfQ==</a></p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779116109071-m1kj2c6sv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\">En estos enlaces podrás ver los recursos que vamos a utilizar para nuestro proyecto. </p>\n<p><img src=\"{{context_path}}/content/resources/manfredsteger-pixel-cells-3947916.svg\" title=\"recursos\" width=\"1236\" height=\"874\" alt=\"recursos\" /><br /></p>\n<p style=\"text-align: center;\"><em>Imagen de Pixabay</em></p>\n<p style=\"text-align: justify;\">En primer lugar, podrás acceder a las herramientas que van a usar los alumnos durante toda la SDA. </p>\n<p style=\"text-align: justify;\"><a href=\"https://padlet.com/alopmar819k/sda-camino-por-la-selva-4o8y39mmpm8lhsh3\">https://padlet.com/alopmar819k/sda-camino-por-la-selva-4o8y39mmpm8lhsh3</a></p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">En este enlace podrás ver las herramientas que vamos a usar como maestros para nuestro día a día. </p>\n<p style=\"text-align: justify;\"><a href=\"https://www.symbaloo.com/shared/AAAAAReBJ6AAA41-5EanfQ==\">https://www.symbaloo.com/shared/AAAAAReBJ6AAA41-5EanfQ==</a></p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115428346-9pyzvavke</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115428346-9pyzvavke</odePageId>
+      <odeBlockId>block-1779117080357-8z6uatitf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115428346-9pyzvavke</odePageId>
+          <odeBlockId>block-1779117080357-8z6uatitf</odeBlockId>
+          <odeIdeviceId>idevice-1779117080348-ffywk4mch</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-13 125214.png" title="infografía" width="927" height="643" alt="infografía" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779117080348-ffywk4mch","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-13 125214.png\" title=\"infografía\" width=\"927\" height=\"643\" alt=\"infografía\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779115442320-i1b9vwndj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779115442320-i1b9vwndj</odePageId>
+      <odeBlockId>block-1779117944781-t1upl0gbz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779115442320-i1b9vwndj</odePageId>
+          <odeBlockId>block-1779117944781-t1upl0gbz</odeBlockId>
+          <odeIdeviceId>idevice-1779117944780-0isr0ez71</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría: </strong></p>
+<p>Ana Isabel López Martínez</p>
+<p><strong>Licencia de uso: </strong></p>
+<p>Este recurso se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA).</p>
+<p><strong>Recursos utilizados: </strong></p>
+<p>Imágenes de Pixabay (licencia libre)</p>
+<p><strong>Descarga del Proyecto: </strong></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779117944780-0isr0ez71","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría: </strong></p>\n<p>Ana Isabel López Martínez</p>\n<p><strong>Licencia de uso: </strong></p>\n<p>Este recurso se distribuye bajo licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA).</p>\n<p><strong>Recursos utilizados: </strong></p>\n<p>Imágenes de Pixabay (licencia libre)</p>\n<p><strong>Descarga del Proyecto: </strong></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
